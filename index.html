@@ -13,17 +13,28 @@
   <body>
     <main class="page">
       <article class="sheet" aria-label="Devanshu Sharma portfolio">
+        <nav class="topnav" aria-label="Primary navigation">
+          <a class="active" href="/">Devanshu Sharma</a>
+          <a href="#writing">Writing</a>
+          <a href="#about">About</a>
+        </nav>
+
         <header class="intro">
-          <p class="eyebrow">Systems Software Engineer</p>
           <h1>Devanshu Sharma</h1>
-          <p class="devanagari">देवांशु शर्मा</p>
+          <p class="subname">Systems Software Engineer</p>
           <p class="summary">
             Building distributed systems, backend infrastructure, databases, and developer-facing tools.
           </p>
-          <p class="location">Dehradun, Uttarakhand</p>
+          <p class="quicklinks">
+            Links:
+            <a href="mailto:devanshusharma658@gmail.com">Email</a>
+            <a href="https://github.com/Devanshusharma2005">GitHub</a>
+            <a href="https://www.linkedin.com/in/devanshu-sharma-a1baaa243">LinkedIn</a>
+          </p>
+          <img class="portrait" src="./assets/devanshu.jpeg" alt="Devanshu Sharma" />
         </header>
 
-        <section>
+        <section id="about">
           <h2>About</h2>
           <div class="copy">
             <p>
@@ -31,10 +42,10 @@
               whether a system stays correct or quietly falls apart.
             </p>
             <p>
-              Currently, I am an intern at <a href="https://clockworklabs.io/">Clockwork Labs</a>, where I am
-              building <a href="https://spacetimedb.com/">SpacetimeDB</a>, a distributed real-time database that
-              combines the database, application server, and synchronization layers into one high-performance
-              environment.
+              Currently, I am a Software Engineer Intern at <a href="https://mastra.ai/">Mastra.ai</a>. Previously,
+              I worked at <a href="https://clockworklabs.io/">Clockwork Labs</a> on
+              <a href="https://spacetimedb.com/">SpacetimeDB</a>, a distributed real-time database that combines the
+              database, application server, and synchronization layers into one high-performance environment.
             </p>
             <p>
               I have also worked on scheduling performance and security at <a href="https://cal.com/">Cal.com</a>
@@ -54,13 +65,23 @@
           <h2>Experience</h2>
           <div class="entries">
             <div class="entry">
-              <p class="time">Jun 2026 - Present</p>
+              <p class="time">2026 - Present</p>
+              <div>
+                <h3>Software Engineer Intern, Mastra.ai</h3>
+                <ul>
+                  <li>Building software engineering work at Mastra.ai; more public details to be added as the internship progresses.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="entry">
+              <p class="time">Jun 2026 - Sep 2026</p>
               <div>
                 <h3>Software Engineer Intern, Clockwork Labs</h3>
                 <ul>
-                  <li>Developing SpacetimeDB, a distributed real-time database combining storage, application logic, and synchronization.</li>
-                  <li>Improving correctness, scalability, and low-latency access for open-source multiplayer and collaborative infrastructure.</li>
-                  <li>Writing practical technical material that helps developers understand real-time and distributed systems.</li>
+                  <li>Contributed to the SpacetimeDB Runtime Core, improving infrastructure for application execution, transaction coordination, and database interaction under real-time workloads.</li>
+                  <li>Improved runtime correctness and performance across latency-sensitive transaction and database paths.</li>
+                  <li>Investigated core execution paths involving concurrency, memory management, and transactional state to support scalable real-time applications with predictable behavior.</li>
                 </ul>
               </div>
             </div>
@@ -132,7 +153,7 @@
           </p>
         </section>
 
-        <section>
+        <section id="writing">
           <h2>Writing</h2>
           <div class="links">
             <a href="https://medium.com/@devanshusharma658/the-talk-of-the-trillions-e5ce2d07c616">The talk of the trillions</a>
