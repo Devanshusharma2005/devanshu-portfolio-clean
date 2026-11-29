@@ -1,0 +1,15 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.169.1/config-schema.json",
+  "name": "devanshu-sharma-portfolio",
+  "compatibility_date": "2026-08-02",
+  "build": {
+    "command": "rm -rf dist && mkdir dist && cp -R index.html styles.css assets dist/"
+  },
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "devanshusharma.com", "custom_domain": true },
+    { "pattern": "www.devanshusharma.com", "custom_domain": true }
+  ]
+}
