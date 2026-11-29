@@ -9,112 +9,33 @@
       content="Devanshu Sharma builds distributed systems, databases, backend infrastructure, and developer-facing tools."
     />
     <meta name="theme-color" content="#f3eee4" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main class="page">
-      <header class="top">
-        <a class="name" href="/">Devanshu Sharma</a>
-        <nav aria-label="Primary">
-          <a href="#work">work</a>
-          <a href="#writing">writing</a>
-          <a href="https://github.com/Devanshusharma2005">github</a>
-        </nav>
-      </header>
+    <main>
+      <h1>Devanshu Sharma</h1>
 
-      <p class="tagline">
-        <span class="dim">hey, i&rsquo;m a</span> systems engineer<span class="dim">,</span><br />
-        database nerd<span class="dim">, and</span><br />
-        infra person<span class="dim">.</span>
+      <p>
+        hey, i&rsquo;m a systems engineer. right now i&rsquo;m at <a href="https://mastra.ai/">Mastra</a> doing
+        infra, infra and infra.
       </p>
 
-      <section class="prose">
-        <p>
-          right now i&rsquo;m at <a href="https://mastra.ai/">Mastra</a> doing infra, infra and infra. before that i was
-          at <a href="https://clockworklabs.io/">Clockwork Labs</a>, poking around the runtime core of
-          <a href="https://spacetimedb.com/">SpacetimeDB</a>.
-        </p>
-        <p>
-          the thing i care about most is <em>correctness</em>. in distributed systems, databases, and concurrency,
-          it&rsquo;s always the tiny details that decide if a system stays right or quietly falls apart. show me code
-          with <em>explicit invariants</em> and i&rsquo;m happy.
-        </p>
-        <p>
-          lately i&rsquo;ve been into real-time infra, distributed databases, search and indexing, schema design, and
-          writing stuff that makes hard systems a little easier to get.
-        </p>
-      </section>
+      <p>
+        before that i worked on <a href="https://spacetimedb.com/">SpacetimeDB</a> at Clockwork Labs, GPU
+        attestation at Ashiba Research, and scheduling at Cal.com.
+      </p>
 
-      <section id="experience">
-        <p class="label">places i&rsquo;ve worked:</p>
-        <ul class="entries">
-          <li>
-            <a class="title" href="https://mastra.ai/">Mastra</a>
-            <p>agentic infra, a terraform provider, atlantis, that kind of stuff</p>
-            <p class="meta">2026, still here</p>
-          </li>
-          <li>
-            <a class="title" href="https://clockworklabs.io/">Clockwork Labs</a>
-            <p>worked on SpacetimeDB&rsquo;s runtime core: transactions, concurrency, the hot paths</p>
-            <p class="meta">jun to sep 2026</p>
-          </li>
-          <li>
-            <a class="title" href="https://ashibaresearch.com/">Ashiba Research</a>
-            <p>built ARC, which checks GPU telemetry and NVIDIA attestation deterministically</p>
-            <p class="meta">may to jun 2026</p>
-          </li>
-          <li>
-            <a class="title" href="https://cal.com/">Cal.com</a>
-            <p>made scheduling faster and safer, killed some O(n&sup2;) availability code</p>
-            <p class="meta">jun to oct 2025, reviewed 200+ PRs</p>
-          </li>
-        </ul>
-      </section>
+      <p>
+        i like databases, distributed systems, and code that&rsquo;s correct for boring reasons. sometimes i
+        <a href="https://medium.com/@devanshusharma658">write about it</a>.
+      </p>
 
-      <section id="work">
-        <p class="label">some things i&rsquo;ve built:</p>
-        <ul class="entries">
-          <li>
-            <a class="title" href="https://medium.com/@devanshusharma658/building-a-high-performance-distributed-search-system-for-10-000-qps-240e5ce48016">Distributed Search Engine</a>
-            <p>sharded search in Go with etcd, Redis, and Bleve</p>
-            <p class="meta">28ms p99 at 7K+ QPS over 24K docs</p>
-          </li>
-          <li>
-            <a class="title" href="https://medium.com/@devanshusharma658/i-built-git-for-database-schemas-f259ce3d3cc5">Diffo</a>
-            <p>basically git, but for your postgres schemas</p>
-            <p class="meta">commit DAG, deterministic ancestry, proper merges</p>
-          </li>
-        </ul>
-      </section>
-
-      <section id="writing">
-        <p class="label">things i&rsquo;ve written:</p>
-        <ul class="writing">
-          <li><a href="https://medium.com/@devanshusharma658/the-talk-of-the-trillions-e5ce2d07c616">The talk of the trillions</a></li>
-          <li><a href="https://medium.com/@devanshusharma658/agent-sandboxes-at-scale-a-distributed-systems-design-for-ai-driven-development-3765f4a9460c">Agent sandboxes at scale</a></li>
-          <li><a href="https://medium.com/@devanshusharma658/i-built-git-for-database-schemas-f259ce3d3cc5">I built Git for database schemas</a></li>
-          <li><a href="https://medium.com/@devanshusharma658/building-a-high-performance-distributed-search-system-for-10-000-qps-240e5ce48016">Building a high-performance distributed search system</a></li>
-        </ul>
-      </section>
-
-      <section class="prose">
-        <p>
-          i studied CS at Graphic Era Hill University in Dehradun (2022 to 2026). most days you&rsquo;ll find me
-          writing Go, C++, or SQL, and messing with Postgres, Redis, etcd, gRPC, Docker, and Linux.
-        </p>
-        <p>say hi if any of this sounds fun to you.</p>
-      </section>
-
-      <img class="portrait" src="./assets/devanshu.jpeg" alt="Devanshu Sharma" />
-
-      <dl class="contact">
-        <div><dt>github</dt><dd><a href="https://github.com/Devanshusharma2005">@Devanshusharma2005</a></dd></div>
-        <div><dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/devanshu-sharma-a1baaa243">devanshu-sharma</a></dd></div>
-        <div><dt>email</dt><dd><a href="mailto:devanshusharma658@gmail.com">devanshusharma658@gmail.com</a></dd></div>
-      </dl>
+      <p class="links">
+        <a href="./projects.html">projects</a>
+        <a href="https://github.com/Devanshusharma2005">github</a>
+        <a href="https://www.linkedin.com/in/devanshu-sharma-a1baaa243">linkedin</a>
+        <a href="mailto:devanshusharma658@gmail.com">email</a>
+      </p>
     </main>
   </body>
 </html>

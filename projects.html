@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects · Devanshu Sharma</title>
+    <meta name="description" content="Things Devanshu Sharma has built." />
+    <meta name="theme-color" content="#f3eee4" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>projects</h1>
+
+      <div class="project">
+        <p>
+          <a href="https://medium.com/@devanshusharma658/building-a-high-performance-distributed-search-system-for-10-000-qps-240e5ce48016">distributed search engine</a>
+        </p>
+        <p>
+          a sharded search system in Go with etcd, Redis, and Bleve. indexes 24K wikipedia docs and holds 28ms p99
+          at 7K+ QPS.
+        </p>
+      </div>
+
+      <div class="project">
+        <p>
+          <a href="https://medium.com/@devanshusharma658/i-built-git-for-database-schemas-f259ce3d3cc5">diffo</a>
+        </p>
+        <p>
+          basically git, but for your postgres schemas. commits form a DAG, ancestry is deterministic, and merges
+          are structured instead of vibes.
+        </p>
+      </div>
+
+      <div class="project">
+        <p>arc</p>
+        <p>
+          built at Ashiba Research. checks GPU telemetry, NVIDIA attestation tokens, and deployment logs and
+          gives you the same answer every time.
+        </p>
+      </div>
+
+      <p class="links">
+        <a href="./">back</a>
+      </p>
+    </main>
+  </body>
+</html>
